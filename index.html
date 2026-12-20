@@ -101,6 +101,32 @@
   .step h3{font-size:1rem;margin:4px 0 8px;line-height:1.25}
   .step p{color:var(--muted);font-size:.86rem;line-height:1.5}
 
+  /* RHINO EXECUCAO */
+  .exec{padding:0;background:#0b0f0c}
+  .ex-box{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:600px}
+  .ex-txt{padding:80px 48px 80px max(22px,calc((100vw - 1080px)/2 + 22px));
+    background:linear-gradient(135deg,#0d1a2a 0%,#0e1f14 60%,#0b0f0c 100%)}
+  .ex-title{font-family:"Exo 2",sans-serif;font-style:italic;font-weight:900;font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1;color:var(--green)}
+  .ex-bar{display:inline-block;margin:14px 0 24px;padding:6px 16px;font-weight:700;font-size:.95rem;color:#0b0f0c;
+    background:linear-gradient(90deg,var(--green),#d4f21c);border-radius:4px}
+  .ex-txt p{color:#b5c2b7;margin-bottom:14px;max-width:520px}
+  .ex-txt p strong{color:var(--text)}
+  .ex-svc{display:grid;gap:12px;margin:26px 0 30px;max-width:420px}
+  .ex-svc div{display:flex;align-items:center;gap:14px;padding:12px 16px;border:1px solid #24402b;border-radius:12px;background:rgba(126,211,33,.05);
+    font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.9rem;transition:transform .3s,border-color .3s}
+  .ex-svc div:hover{transform:translateX(6px);border-color:var(--green)}
+  .ex-svc svg{width:28px;height:28px;fill:var(--green);flex:0 0 28px}
+  .ex-img{position:relative;overflow:hidden}
+  .ex-img::before{content:"";position:absolute;inset:0;background:url(img/execucao.jpg) center/cover no-repeat;transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+  .ex-box.in .ex-img::before{transform:scale(1)}
+  .ex-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0f0c 0%,rgba(11,15,12,0) 35%)}
+
+  /* CLIENTES */
+  .clients{background:#fff;color:#111;text-align:center}
+  .clients .tag{color:#4a9a12}
+  .clients h2{color:#5ba51a;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(1.2rem,4.6vw,2rem)}
+  .clients img{width:100%;max-width:980px;height:auto;display:block;margin:10px auto 0}
+
   /* RHINO ACADEMY */
   .academy{padding:88px 0}
   .ac-box{display:grid;grid-template-columns:5fr 7fr;border:1px solid #223024;border-radius:22px;overflow:hidden;
@@ -212,6 +238,10 @@
     .links{grid-template-columns:repeat(3,1fr)}
     .grid{grid-template-columns:1fr 1fr}
     .ac-box{grid-template-columns:minmax(0,1fr)}
+    .ex-box{grid-template-columns:minmax(0,1fr)}
+    .ex-img{min-height:260px;order:-1}
+    .ex-img::after{background:linear-gradient(180deg,rgba(11,15,12,0) 50%,#0d1a2a 100%)}
+    .ex-txt{padding:40px 22px 56px}
     .steps{grid-template-columns:1fr;gap:0}
     .steps::before{left:38px;right:auto;top:20px;bottom:20px;width:2px;height:auto;background:linear-gradient(180deg,transparent,var(--green) 10%,var(--green) 90%,transparent)}
     .step{display:grid;grid-template-columns:78px 1fr;gap:18px;text-align:left;padding:14px 0}
@@ -329,6 +359,25 @@
   </div>
 </section>
 
+<section class="exec" id="execucao">
+  <div class="ex-box">
+    <div class="ex-txt">
+      <div class="ex-title">RHINO EXECUÇÃO</div>
+      <div class="ex-bar">Engenharia aplicada à execução industrial</div>
+      <p>A <strong>RHINO Execução</strong> é a frente operacional do ecossistema RHINO, dedicada à realização de serviços industriais, manutenção, montagem e instalação de máquinas, equipamentos e estruturas.</p>
+      <p>Atuamos conectando conhecimento técnico, planejamento e execução, oferecendo soluções direcionadas às necessidades de empresas e operações industriais.</p>
+      <p>Nossa atuação integra serviços mecânicos, eletromecânicos e atividades de montagem industrial, buscando atender cada demanda com <strong>responsabilidade, segurança e qualidade</strong> na execução.</p>
+      <div class="ex-svc">
+        <div><svg><use href="#i-gear"/></svg>Serviços mecânicos</div>
+        <div><svg><use href="#i-bolt"/></svg>Serviços eletromecânicos</div>
+        <div><svg><use href="#i-factory"/></svg>Montagem industrial</div>
+      </div>
+      <a class="btn btn-main" href="https://wa.me/5527998913392?text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20um%20servi%C3%A7o%20da%20RHINO%20Execu%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg fill="currentColor"><use href="#i-wpp"/></svg> Solicitar orçamento</a>
+    </div>
+    <div class="ex-img" aria-hidden="true"></div>
+  </div>
+</section>
+
 <section class="academy" id="treinamentos">
   <div class="wrap">
     <div class="ac-box">
@@ -395,6 +444,14 @@
   </div>
 </section>
 
+<section class="clients" id="clientes">
+  <div class="wrap">
+    <div class="tag">Quem confia na RHINO</div>
+    <h2>Clientes e empresas atendidas</h2>
+    <img src="img/clientes.png" alt="Logos de clientes: Grancafé, Delpi, Radiex, Transloc, Leandro FX, Normatel, MTL, Linhares Transportes, Vipcar, Industrial Serviços, Limazzi, R3 Refratários e WEG" loading="lazy" width="1469" height="636">
+  </div>
+</section>
+
 <section class="pf" id="portfolio">
   <div class="wrap">
     <div class="box">
@@ -429,7 +486,7 @@
   mark('.ac-box');mark('.nr','rv-r',.06);
   mark('.about img','rv-l');mark('.about .wrap>div','rv-r');
   mark('.city .wrap>div','rv-l');mark('.city img','rv-r');
-  mark('.pf .box');
+  mark('.pf .box');mark('.ex-box');mark('.ex-svc div','rv-l',.12);mark('.clients img');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
     if(e.target.classList.contains('ac-box'))count(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
